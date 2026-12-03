@@ -13,7 +13,7 @@
 - Added rules: `workspace-boundary.md` (immutable), `git-workflow.md` (always commit to `dev`), `handover-update.md` (update `HANDOVER.md` after finishing any task), `instructions-file.md` (maintain `INSTUCTIONS.md` in project root).
 - Created `INSTUCTIONS.md` in project root (verified included in `.github/workflows/release-main.yml` `.zip` output).
 - Added workflow: `merge-to-main.md`.
-- Created `.github/workflows/release-main.yml` (SemVer bump, `CHANGELOG.md`, `.zip` excluding `CHANGELOG.md` & `.git/`, GitHub Release).
+- Updated `.github/workflows/release-main.yml` to `actions/checkout@v5` and `gh release create` (removing Node.js 20 deprecation warnings).
 - Documented 2-part primer architecture (Go TUI + independent backend) in `GUIDELINES.md`.
 - Installed `charm.land` v2 libraries (`bubbletea/v2`, `bubbles/v2`, `lipgloss/v2`, `huh/v2`, `wish/v2`, `fang/v2`, `glamour/v2`, `log/v2`, `harmonica`) into `app/go.mod`.
 
