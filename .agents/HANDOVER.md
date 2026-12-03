@@ -4,17 +4,17 @@
 
 ## Current State
 
-- Status: `.agents` and GitHub release workflow configured.
-- Go verified: `go1.25.3 windows/amd64`.
-- Git repo not yet initialized locally (`.git` missing).
+- Status: `.agents` and GitHub release workflow configured; Go (`go1.25.3` / `go1.26.0` toolchain) and all `charm.land` v2 libraries installed in `app/`.
+- Git repo initialized locally.
 
 ## Completed
 
 - Created `.agents/` structure (`skills/`, `agents/`, `rules/`, `workflow/`, `hooks/`).
-- Added rules: `workspace-boundary.md` (immutable), `git-workflow.md` (always commit to `dev`).
+- Added rules: `workspace-boundary.md` (immutable), `git-workflow.md` (always commit to `dev`), `handover-update.md` (update `HANDOVER.md` after finishing any task).
 - Added workflow: `merge-to-main.md`.
 - Created `.github/workflows/release-main.yml` (SemVer bump, `CHANGELOG.md`, `.zip` excluding `CHANGELOG.md` & `.git/`, GitHub Release).
 - Documented 2-part primer architecture (Go TUI + independent backend) in `GUIDELINES.md`.
+- Installed `charm.land` v2 libraries (`bubbletea/v2`, `bubbles/v2`, `lipgloss/v2`, `huh/v2`, `wish/v2`, `fang/v2`, `glamour/v2`, `log/v2`, `harmonica`) into `app/go.mod`.
 
 ## Pending / Next Steps
 
