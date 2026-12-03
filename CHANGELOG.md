@@ -1,3 +1,7 @@
+## v0.0.3 (2026-12-03)
+
+- chore(ci): name release zip after repo name and version (a877104)
+
 ## v0.0.2 (2026-12-03)
 
 - chore: update release workflow to checkout@v5 and gh release create (5481de8)
