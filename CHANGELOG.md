@@ -1,3 +1,7 @@
+## v0.0.2 (2026-12-03)
+
+- chore: update release workflow to checkout@v5 and gh release create (5481de8)
+
 ## v0.0.1 (2026-12-03)
 
 - docs: add INSTUCTIONS.md and instructions-file rule (455fb76)
