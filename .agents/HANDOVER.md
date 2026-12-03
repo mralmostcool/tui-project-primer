@@ -10,7 +10,8 @@
 ## Completed
 
 - Created `.agents/` structure (`skills/`, `agents/`, `rules/`, `workflow/`, `hooks/`).
-- Added rules: `workspace-boundary.md` (immutable), `git-workflow.md` (always commit to `dev`), `handover-update.md` (update `HANDOVER.md` after finishing any task).
+- Added rules: `workspace-boundary.md` (immutable), `git-workflow.md` (always commit to `dev`), `handover-update.md` (update `HANDOVER.md` after finishing any task), `instructions-file.md` (maintain `INSTUCTIONS.md` in project root).
+- Created `INSTUCTIONS.md` in project root (verified included in `.github/workflows/release-main.yml` `.zip` output).
 - Added workflow: `merge-to-main.md`.
 - Created `.github/workflows/release-main.yml` (SemVer bump, `CHANGELOG.md`, `.zip` excluding `CHANGELOG.md` & `.git/`, GitHub Release).
 - Documented 2-part primer architecture (Go TUI + independent backend) in `GUIDELINES.md`.
